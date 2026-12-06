@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=100&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:161b22&height=100&section=header" width="100%" />
 
 <div align="center">
 
-<img src="./avatar.png" width="90" />
+<img src="https://avatars.githubusercontent.com/vkfq?size=180" width="90" height="90" style="border-radius:50%" />
 
 # vkfq
 
