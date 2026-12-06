@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://github.com/SEU_USER.png" width="90" />
+<img src="./avatar.png" width="90" />
 
 # vkfq
 
