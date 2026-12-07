@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/vkfq?size=240" width="240" height="240" style="border-radius:70%" />
+<img src="https://avatars.githubusercontent.com/vkfq?size=180" width="180" height="180" style="border-radius:70%" />
 
 # vkfq
 
