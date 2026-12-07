@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:161b22&height=300&section=header" width="300%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:161b22&height=150&section=header" width="300%" />
 
 <div align="center">
 
