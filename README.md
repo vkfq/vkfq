@@ -8,7 +8,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&pause=2000&color=888888&center=true&vCenter=true&width=350&lines=developer+%C2%B7+brasil;always+building+something." />
 
-![Views](https://komarev.com/ghpvc/?username=tavvkkj&style=flat-square&color=333333&label=views)
+![Views](https://komarev.com/ghpvc/?username=vkfq&style=flat-square&color=333333&label=views)
 
 ---
 
