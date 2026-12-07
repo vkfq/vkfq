@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/vkfq?size=180" width="180" height="180" style="border-radius:70%" />
+<img src="https://avatars.githubusercontent.com/vkfq?size=180" width="160" height="180" style="border-radius:70%" />
 
 # vkfq
 
@@ -22,3 +22,13 @@ vkfq@github:~$ cat quote.txt
 ```
 
 </div>
+
+---
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg)
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:000000,50:1a1a1a,100:000000&section=footer&animation=fadeIn"/>
